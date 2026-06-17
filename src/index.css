@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-diamond-silver: #C0C0C0;
+  --color-deep-charcoal: #121212;
+  --color-steel-gray: #4A4A4A;
+  --color-electric-blue: #0088FF;
+  --color-electric-blue-hover: #0077E6;
+  --color-glass: rgba(255, 255, 255, 0.05);
+
+  --font-sans: "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-display: "Helvetica Neue", Arial, system-ui, sans-serif;
+}
